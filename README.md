@@ -1,7 +1,7 @@
 # Swift Table
 
 <div align="center">
-  <img width="250" height="250" alt="Logo for Form Canvas" src="./public/logo.png" />
+  <img width="250" height="250" alt="Logo for Swift Table" src="./public/logo.png" />
 </div>
 
 Swift Table is a high-performance, production-grade data table engine built with React, TypeScript, Tailwind CSS, styled-components, and Zustand. It is designed for modern SaaS dashboards, admin panels, and enterprise internal tools that require scalable data handling, clean architecture, and excellent performance.
